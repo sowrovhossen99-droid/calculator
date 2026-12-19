@@ -1,0 +1,28 @@
+{
+    "versionCode":  4,
+    "versionName":  "1.3",
+    "minCode":  0,
+    "date":  "2026-12-19",
+    "apk":  "https://github.com/sowrovhossen99-droid/calculator/releases/latest/download/Calivo.apk",
+    "page":  "https://github.com/sowrovhossen99-droid/calculator/releases/latest",
+    "notes":  {
+                  "bn":  [
+                             "গ্রাফ মোড ও ভাসমান গ্রাফ উইন্ডো (৬টি ফাংশন, মূল/সর্বোচ্চ/সর্বনিম্ন)",
+                             "ধাপে ধাপে সমীকরণ সমাধান",
+                             "ছবি তুলে সমীকরণ সমাধান",
+                             "হোম স্ক্রিন উইজেট: ক্যালকুলেটর, শর্টকাট, আজকের তারিখ",
+                             "পর্যায় সারণিতে সব বৈশিষ্ট্য ও রঙের গ্রেডিয়েন্ট",
+                             "অ্যাপের ভেতর থেকেই আপডেট",
+                             "বাগ ফিক্স"
+                         ],
+                  "en":  [
+                             "Graph mode and floating graph window (6 functions, roots/max/min)",
+                             "Step-by-step equation solver",
+                             "Solve equations from a photo",
+                             "Home-screen widgets: calculator, shortcuts, today\u0027s date",
+                             "Periodic table: all properties and colour trends",
+                             "In-app update",
+                             "Bug fixes"
+                         ]
+              }
+}
